@@ -42,7 +42,7 @@ class OperationalIntelligence:
 
     def ecossistema_tecnico(self) -> Dict[str, List[str]]:
         return {
-            "Dados_e_Modelagem": ["Python (Pandas, NumPy)", "SQL (PostgreSQL)", "Excel Avançado / VBA"],
+            "Dados_e_Modelagem": ["Python (Pandas, NumPy)", "R", "Julia", "Stata", "SQL (PostgreSQL)", "Excel Avançado / VBA"],
             "Automacao_e_Cloud": ["Google Apps Script", "Docker", "Git / GitHub"],
             "BI_e_Corporativo": ["Power BI", "SAP (Controladoria/Finanças)", "ERP / WMS / TMS"]
         }
@@ -77,7 +77,7 @@ if __name__ == "__main__":
 
 | Domínio | Foco da Arquitetura | Status |
 | :--- | :--- | :---: |
-| **🚛 Controladoria Logística & Frota** | Modelagem relacional SQL, automação de Torre de Controle (Apps Script) e motor comercial de precificação rodoviária em Python. | `Ativo` |
+| [**🚛 Controladoria Logística & Frota**](https://github.com/railodsouza/controle-logistico-kpi-portfolio) | Modelagem relacional SQL, automação de Torre de Controle (Apps Script) e motor comercial de precificação rodoviária em Python. | `Ativo` |
 | **📊 Inteligência Financeira & P&L** | Auditoria de margens, análise de viabilidade econômica, indicadores de desempenho e simulações de cenários. | `Em construção` |
 | **⚖️ Perícia & Cálculos Quantitativos** | Algoritmos de auditoria contábil-financeira, revisão de passivos e modelagem de séries históricas. | `Em construção` |
 
