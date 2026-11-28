@@ -86,6 +86,6 @@ if __name__ == "__main__":
 ### 📊 Métricas do GitHub
 
 <p align="left">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=railodsouza&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=railodsouza&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=6"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=railodsouza&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&cache_seconds=1800"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=railodsouza&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=6&cache_seconds=1800"/>
 </p>
