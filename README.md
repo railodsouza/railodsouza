@@ -11,6 +11,9 @@ Transformo operações físicas complexas e dados financeiros dispersos em **arq
   <a href="https://github.com/railodsouza?tab=repositories">
     <img alt="Repositórios" src="https://img.shields.io/badge/Portfólio-Explorar_Projetos-F59E0B?style=for-the-badge&logo=github&logoColor=black"/>
   </a>
+  <a href="https://github.com/railodsouza?tab=repositories&sort=stargazers">
+    <img alt="Estrelas" src="https://custom-icon-badges.demolab.com/github/stars/railodsouza?color=1E293B&style=for-the-badge&labelColor=0F172A&logo=star&label=Stars"/>
+  </a>
 </p>
 
 ---
@@ -47,3 +50,39 @@ class OperationalIntelligence:
 if __name__ == "__main__":
     core = OperationalIntelligence()
     assert core.filosofia is not None
+```
+
+---
+
+### 🛠️ Stack & Ferramentas de Construção
+
+<p align="left">
+  <img alt="Python" title="Python" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
+  <img alt="Pandas" title="Pandas" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"/>
+  <img alt="PostgreSQL" title="SQL / PostgreSQL" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"/>
+  <img alt="Google Cloud / Apps Script" title="Google Apps Script" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg"/>
+  <img alt="Docker" title="Docker" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"/>
+  <img alt="Git" title="Git" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
+  <img alt="VS Code" title="VS Code" width="32px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"/>
+</p>
+
+---
+
+### 📂 Vitrine de Soluções (Em Expansão)
+
+> *Cada repositório deste perfil resolve um gargalo real de negócio — unindo rigor econômico, regras operacionais e código auditável.*
+
+| Domínio | Foco da Arquitetura | Status |
+| :--- | :--- | :---: |
+| **🚛 Controladoria Logística & Frota** | Modelagem relacional SQL, automação de Torre de Controle (Apps Script) e motor comercial de precificação rodoviária em Python. | `Ativo` |
+| **📊 Inteligência Financeira & P&L** | Auditoria de margens, análise de viabilidade econômica, indicadores de desempenho e simulações de cenários. | `Em construção` |
+| **⚖️ Perícia & Cálculos Quantitativos** | Algoritmos de auditoria contábil-financeira, revisão de passivos e modelagem de séries históricas. | `Em construção` |
+
+---
+
+### 📊 Métricas do GitHub
+
+<p align="left">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=railodsouza&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=railodsouza&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=6"/>
+</p>
